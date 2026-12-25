@@ -1,0 +1,6 @@
+# Build output
+*.exe
+
+# Personal: Discord sign-in, app ID, VIP list and widget position
+StatsWidget.*.dat
+StatsWidget.*.txt
